@@ -1,4 +1,4 @@
-# Backend Challenge – Matrix Operations Service
+# Backend Challenge – Matrix Operations Deployed in Kubernetes using CircleCi/CICD 
 
 ![Go](https://img.shields.io/badge/Go-1.20+-blue.svg)
 ![Docker](https://img.shields.io/badge/Docker-Enabled-blue.svg)
